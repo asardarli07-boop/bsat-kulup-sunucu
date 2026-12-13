@@ -1,0 +1,2 @@
+drwxrwxr-x 2 alisardarli kulup 4096 Dec 13 16:20 /srv/kulup
+kulup:x:1001:alisardarli
